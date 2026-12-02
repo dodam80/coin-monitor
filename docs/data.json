@@ -1,42 +1,40 @@
 {
-  "updated_at": "2026-12-01 20:08 KST",
+  "updated_at": "2026-12-02 18:05 KST",
   "coins": [
     {
       "market": "KRW-BTC",
-      "price": 82363000.0,
-      "sma_short": 80566700.0,
-      "sma_long": 80706400.0,
-      "rsi": 86.7,
-      "golden_state": false,
-      "signal": "매도 참고",
+      "price": 80628000.0,
+      "sma_short": 80943750.0,
+      "sma_long": 80797250.0,
+      "rsi": 36.1,
+      "golden_state": true,
+      "signal": "관망",
       "reasons": [
-        "RSI 86.7 과매수 구간에서 하락 전환"
+        "뚜렷한 신호 없음"
       ]
     },
     {
       "market": "KRW-ETH",
-      "price": 2302000.0,
-      "sma_short": 2253800.0,
-      "sma_long": 2243650.0,
-      "rsi": 81.5,
+      "price": 2252000.0,
+      "sma_short": 2254000.0,
+      "sma_long": 2251600.0,
+      "rsi": 39.8,
       "golden_state": true,
-      "signal": "매도 참고",
+      "signal": "관망",
       "reasons": [
-        "RSI 81.5 과매수 구간에서 하락 전환"
+        "뚜렷한 신호 없음"
       ]
     },
     {
       "market": "KRW-XRP",
-      "price": 1292.0,
-      "sma_short": 1271.0,
-      "sma_long": 1270.0,
-      "rsi": 72.3,
+      "price": 1272.0,
+      "sma_short": 1277.0,
+      "sma_long": 1273.0,
+      "rsi": 33.3,
       "golden_state": true,
       "signal": "관망",
       "reasons": [
-        "골든크로스 발생 (단기선이 장기선 위로)",
-        "RSI 72.3 과매수 구간에서 하락 전환",
-        "매수·매도 신호가 동시에 나와 관망"
+        "뚜렷한 신호 없음"
       ]
     }
   ]
