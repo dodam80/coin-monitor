@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-09 16:52 KST",
+  "updated_at": "2026-12-10 08:19 KST",
   "coins": [
     {
       "market": "KRW-BTC",
-      "price": 65005000.0,
-      "sma_short": 63878750.0,
-      "sma_long": 64089783.0,
-      "rsi": 68.7,
-      "golden_state": false,
+      "price": 67833000.0,
+      "sma_short": 66541200.0,
+      "sma_long": 64804367.0,
+      "rsi": 73.5,
+      "golden_state": true,
       "signal": "관망",
       "reasons": [
         "뚜렷한 신호 없음"
@@ -15,11 +15,11 @@
     },
     {
       "market": "KRW-ETH",
-      "price": 1939000.0,
-      "sma_short": 1927050.0,
-      "sma_long": 1959983.0,
-      "rsi": 53.8,
-      "golden_state": false,
+      "price": 2030000.0,
+      "sma_short": 1986250.0,
+      "sma_long": 1960433.0,
+      "rsi": 71.4,
+      "golden_state": true,
       "signal": "관망",
       "reasons": [
         "뚜렷한 신호 없음"
@@ -27,11 +27,11 @@
     },
     {
       "market": "KRW-XRP",
-      "price": 1073.0,
-      "sma_short": 1067.0,
-      "sma_long": 1068.0,
-      "rsi": 49.1,
-      "golden_state": false,
+      "price": 1096.0,
+      "sma_short": 1085.0,
+      "sma_long": 1074.0,
+      "rsi": 60.0,
+      "golden_state": true,
       "signal": "관망",
       "reasons": [
         "뚜렷한 신호 없음"
